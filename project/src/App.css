@@ -1,4 +1,4 @@
-/* #root {
+/* /* #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -40,3 +40,55 @@
 .read-the-docs {
   color: #888;
 } */
+/* Center container */
+/* .container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef2f5;
+}
+
+/* Card styling */
+/* .card {
+  width: 320px;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+/* .heading {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+List */
+/* .list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+} */
+
+/* .item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+} */
+/* 
+.item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+.value {
+  color: #000;
+}  */
